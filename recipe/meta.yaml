@@ -3,7 +3,7 @@
 
 package:
   name: r-comparegroups
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cf7c8ef62ab90c332f06a1278da48ab1bb14e5cae91286402cb3a9fdc56f7796
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
